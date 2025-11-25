@@ -1,4 +1,5 @@
-### This project is a website for FurEver Wild Rehabilitation!
+**This project is a website for FurEver Wild Rehabilitation!**
+
 I'll update this as the project continues.
 
 File structure is as follows
