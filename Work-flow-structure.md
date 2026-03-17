@@ -7,4 +7,5 @@
 Code practices
 - Use imports for media (images, pdfs, etc) since docker compose up breaks using paths directly.
 - Use descriptive id and class names
+- Use IDs over class names for things that are only used once
 - Use React components when you would repeat code
